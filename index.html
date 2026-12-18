@@ -38,6 +38,7 @@ a{color:inherit}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 .rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
 @keyframes rv{from{opacity:.15;transform:translateY(36px)}to{opacity:1;transform:none}}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -56,7 +57,7 @@ nav .wrap{display:flex;align-items:center;gap:22px}
 .links a:hover{background:#f2652214;color:var(--ember)}
 nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 @media(max-width:960px){.links{display:none}}
-@media(max-width:420px){nav .btn span{display:none}nav .btn{padding:0 14px}}
+@media(max-width:700px){nav .btn{display:none}}
 </style>
 <nav id="nav"><div class="wrap">
   <a class="brand" href="#inicio"><img src="icono.webp" alt="" width="46" height="46"><span><b>NUMEROLOGÍA</b><small>PITAGÓRICA</small></span></a>
@@ -373,6 +374,38 @@ footer.foot .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-bet
 </section>
 <footer class="foot"><div class="wrap"><span>© <span id="yr"></span> Numerología Pitagórica · Mar del Plata</span><span>Desarrollado por <strong style="color:#f4cdb6">Brisa Ortiz Dev</strong></span></div></footer>
 <a class="fab js-wa" id="fab" href="#reservar" aria-label="Reservar turno por WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+
+<style>
+/* ===== Ajustes para celular ===== */
+.field span,.lead,.hero p,.about p{overflow-wrap:anywhere}
+/* Campo de fecha: en iPhone el control nativo no respeta el ancho y corta el texto */
+input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:100%;min-width:0;min-height:54px;line-height:1.3;text-align:left}
+input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
+input[type=date]::-webkit-datetime-edit{padding:0}
+@media(max-width:600px){
+  .band{padding-left:18px;padding-right:18px}
+  .cta .btn,.about .btn,.final .btn{width:100%;justify-content:center;text-align:center;padding:0 18px}
+  .chips{gap:6px 14px;font-size:11px;letter-spacing:.1em}
+  .panel{padding:20px 16px;border-radius:22px}
+  .tabs button{font-size:14px;line-height:1.15;padding:0 6px}
+  .field input{padding:12px 14px}
+  .field span{font-size:13.5px;line-height:1.4}
+  .grid9{gap:8px;max-width:300px;margin:0 auto}
+  .grid9 div{font-size:24px;border-radius:14px}
+  .grid9 div small{font-size:8px;letter-spacing:.04em;margin-top:-8px}
+  .out h3{font-size:22px}
+  .steps-sum{overflow-wrap:anywhere}
+  .card{padding:28px 22px}
+  .st{padding:26px 22px}
+  .q{padding:28px 22px}
+  .q p{font-size:19px}
+  .faq summary{padding:18px 18px;font-size:19px}
+  .faq details p{padding:0 18px 18px}
+  .vals li{font-size:13px;padding:7px 13px}
+  .final p,.final h2{padding:0 4px}
+}
+@media(max-width:360px){.grid9 div small{display:none}.grid9 div{font-size:26px}}
+</style>
 
 <script>
 {
