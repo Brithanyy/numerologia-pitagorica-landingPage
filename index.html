@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numerología Pitagórica</title>
+<meta name="claude:search" content="Landing page de una numeróloga pitagórica con calculadora interactiva del número de camino de vida y de expresión, testimonios en carrusel, preguntas frecuentes y reserva de turno por WhatsApp. Estilo místico en crema y naranja con geometría sagrada, estrellas que titilan y secciones con ondas. También: web de numerología, tarot, astrología.">
+<meta name="description" content="Conocé tu camino de vida a través de la Numerología Pitagórica. Lecturas personalizadas con tu nombre completo y fecha de nacimiento.">
+<link rel="icon" href="icono.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Prata&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#fef5ee;--peach:#fde6d6;--sun:#f26522;--sun2:#ff8a3d;--ember:#c2410c;--deep:#3b1408;--night:#2a0e05;--ink:#4a1d0c;--soft:#8a5a44;--line:#f6cdb2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Prata,Georgia,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+.band{position:relative;padding:clamp(64px,9vw,120px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto;position:relative}
+.kick{display:block;font:700 12px Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--sun);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;border:0;background:var(--sun);color:#fff;font:700 16px Manrope,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 14px 30px -14px #f26522;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:var(--ember);box-shadow:0 18px 36px -14px #c2410c}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--sun);box-shadow:none}
+.btn.ghost:hover{background:#f2652214}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.spark{display:inline-block;width:18px;height:18px;flex:none;background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wave{position:absolute;left:0;width:100%;height:clamp(40px,6vw,80px);pointer-events:none}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+@keyframes rv{from{opacity:.15;transform:translateY(36px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:30;padding:12px max(5vw,16px);background:#fef5eecc;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:box-shadow .3s}
+nav.sc{box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:46px;height:46px;border-radius:50%}
+.brand b{display:block;font:600 17px Cinzel,serif;letter-spacing:.08em;color:var(--sun);line-height:1.1}
+.brand small{display:block;font:600 11px Cinzel,serif;letter-spacing:.3em;color:var(--soft)}
+.links{display:flex;gap:4px}
+.links a{font-weight:600;font-size:15px;text-decoration:none;padding:8px 12px;border-radius:20px;transition:background .2s,color .2s}
+.links a:hover{background:#f2652214;color:var(--ember)}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:960px){.links{display:none}}
+@media(max-width:420px){nav .btn span{display:none}nav .btn{padding:0 14px}}
+</style>
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#inicio"><img src="icono.webp" alt="" width="46" height="46"><span><b>NUMEROLOGÍA</b><small>PITAGÓRICA</small></span></a>
+  <div class="links"><a href="#sobre-mi">Sobre mí</a><a href="#que-es">Qué es</a><a href="#calcula">Calculá tu número</a><a href="#lectura">Tu lectura</a><a href="#testimonios">Testimonios</a><a href="#preguntas">Preguntas</a></div>
+  <a class="btn js-wa" href="#reservar"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>Reservar turno</span></a>
+</div></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol></svg>
+
+<style>
+.hero{overflow-x:clip;padding-top:clamp(30px,5vw,70px);padding-bottom:clamp(50px,7vw,90px);background:radial-gradient(60% 70% at 22% 45%,#ffe3cc 0,transparent 70%),radial-gradient(40% 50% at 90% 10%,#fde0cc 0,transparent 70%),var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,70px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{order:-1;max-width:430px;margin:0 auto}}
+.stage{position:relative;aspect-ratio:1;width:100%}
+.blob{position:absolute;inset:6% 8% 4% 4%;background:var(--peach);border-radius:46% 54% 42% 58%/52% 40% 60% 48%;animation:morph 14s ease-in-out infinite}
+.blob2{position:absolute;inset:0 2% 12% 10%;border-radius:58% 42% 55% 45%/42% 58% 42% 58%;background:#fbd5bb66;animation:morph 18s ease-in-out infinite reverse}
+@keyframes morph{50%{border-radius:58% 42% 52% 48%/44% 58% 42% 56%}}
+.orbit{position:absolute;inset:-2% -4% -2% -2%;animation:spin 40s linear infinite}
+.orbit svg{width:100%;height:100%;overflow:visible}
+.emblem{position:absolute;inset:11% 11% 9% 9%;border-radius:50%;overflow:hidden;background:var(--cream);box-shadow:0 30px 70px -30px #c2410c88,inset 0 0 0 1px #f6cdb2}
+.emblem img{width:100%;height:100%;object-fit:cover;display:block}
+.glow{position:absolute;left:50%;top:51%;width:26%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#fff6ec 0,#ffb27a88 40%,transparent 70%);mix-blend-mode:screen;animation:pulse 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.35);opacity:.6}}
+.tw{position:absolute;color:var(--sun);animation:tw 3s ease-in-out infinite}
+.chips{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:24px;font:700 12px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.chips span{display:inline-flex;align-items:center;gap:8px}
+.chips .spark{width:14px;height:14px;color:var(--sun)}
+.hero h1{font-size:clamp(42px,5.8vw,74px);color:var(--ink);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p{color:var(--soft);font-size:19px;max-width:52ch;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .in{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .in:nth-child(2){animation-delay:.1s}.hero .in:nth-child(3){animation-delay:.2s}.hero .in:nth-child(4){animation-delay:.3s}
+.stage{animation:up 1s .15s cubic-bezier(.2,.7,.2,1) both}
+</style>
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <div class="chips in"><span><i class="spark"></i>Lectura personalizada</span><span><i class="spark"></i>Nombre y fecha de nacimiento</span><span><i class="spark"></i>Más de 20 años de experiencia</span></div>
+      <h1 class="in">Conocé tu camino de vida a través de <em>los números.</em></h1>
+      <p class="in">Descubrí el poder oculto en tus números con la sabiduría ancestral pitagórica. Comprender tus vibraciones numéricas te ayuda a ver con claridad tu propósito y tu destino.</p>
+      <div class="cta in"><a class="btn js-wa" href="#reservar"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>Reservar mi lectura</a><a class="btn ghost" href="#calcula">Calculá tu número gratis</a></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="blob2"></div><div class="blob"></div>
+      <div class="orbit"><svg viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="49" ry="47" fill="none" stroke="#f26522" stroke-width=".25" stroke-dasharray=".6 1.6"/><circle cx="96" cy="36" r="1.3" fill="#f26522"/><circle cx="12" cy="82" r="1" fill="#f26522"/></svg></div>
+      <div class="emblem"><img src="emblema.webp" alt="" width="760" height="708"></div>
+      <div class="glow"></div>
+      <i class="spark tw" style="left:2%;top:18%;width:22px;height:22px"></i>
+      <i class="spark tw" style="right:4%;top:8%;animation-delay:1s"></i>
+      <i class="spark tw" style="right:0;bottom:22%;width:24px;height:24px;animation-delay:.5s"></i>
+      <i class="spark tw" style="left:12%;bottom:2%;width:14px;height:14px;animation-delay:1.6s"></i>
+    </div>
+  </div>
+</header>
+
+<style>
+.dark{background:var(--deep);color:#fde6d6}
+.dark .kick{color:var(--sun2)}
+.center{text-align:center}
+.emblem-mini{width:70px;height:70px;margin:0 auto 14px;color:var(--sun2)}
+.emblem-mini svg{width:100%;height:100%;animation:spin 30s linear infinite}
+.dark h2{font-size:clamp(34px,4.6vw,56px);color:#fff1e6;max-width:20ch;margin:0 auto}
+.divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:24px auto 52px;color:var(--sun2)}
+.divider i{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--sun2))}
+.divider i:last-child{transform:scaleX(-1)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.card{position:relative;padding:36px 32px;border-radius:20px;background:#ffffff08;border:1px dashed #ff8a3d66;transition:transform .35s,background .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);background:#ffffff10;border-color:var(--sun2)}
+.card .n{font:400 46px Prata,serif;color:var(--sun2);line-height:1}
+.card h3{font-size:28px;color:#fff1e6;margin:22px 0 14px}
+.card hr{width:44px;height:2px;border:0;background:var(--sun);margin:0 0 16px}
+.card p{margin:0 0 18px;color:#f4cdb6}
+.card small{display:flex;align-items:center;gap:8px;font:700 11px Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fde6d6}
+.card small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px;margin-top:70px;text-align:center}
+.stats b{display:block;font:400 clamp(44px,5vw,62px) Prata,serif;color:#fff1e6;line-height:1}
+.stats b em{font-style:normal;color:var(--sun2)}
+.stats span{display:block;margin-top:12px;font:700 11px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#f4cdb6}
+</style>
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,72px);align-items:center}
+@media(max-width:900px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.medal{position:relative;aspect-ratio:1;max-width:400px;width:100%;margin:0 auto;display:grid;place-items:center}
+.medal::before{content:"";position:absolute;inset:4%;border-radius:46% 54% 42% 58%/52% 40% 60% 48%;background:var(--peach);animation:morph 14s ease-in-out infinite}
+.medal::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px dashed #f26522aa;animation:spin 50s linear infinite}
+.medal .yrs{position:relative;text-align:center}
+.medal .yrs b{display:block;font:400 clamp(90px,14vw,150px)/1 Prata,serif;color:var(--sun);text-shadow:0 10px 40px #f2652255}
+.medal .yrs span{display:block;margin-top:6px;font:700 12px Manrope,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.medal .tw{position:absolute}
+.about h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:20px}
+.about h2 em{font-style:normal;color:var(--sun)}
+.about p{color:var(--soft);font-size:18px;margin:0 0 16px;max-width:58ch}
+.about .sign{font:400 30px Prata,serif;color:var(--sun);margin:22px 0 26px}
+.vals{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 28px}
+.vals li{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:14px}
+.vals .spark{width:12px;height:12px;color:var(--sun)}
+</style>
+<section class="band about" id="sobre-mi">
+  <div class="wrap">
+    <div class="medal rv" aria-hidden="true">
+      <div class="yrs"><b>+20</b><span>años de experiencia</span></div>
+      <i class="spark tw" style="left:6%;top:14%;width:22px;height:22px"></i>
+      <i class="spark tw" style="right:8%;top:22%;animation-delay:.8s"></i>
+      <i class="spark tw" style="right:16%;bottom:8%;width:14px;height:14px;animation-delay:1.4s"></i>
+    </div>
+    <div>
+      <span class="kick rv">Sobre mí</span>
+      <h2 class="rv">Hola, soy <em>Sandra.</em></h2>
+      <p class="rv">Hace más de 20 años que realizo lecturas de Numerología Pitagórica y acompaño a personas a conocerse a través de sus números. Para mí, cada nombre y cada fecha de nacimiento guardan una historia única que vale la pena descubrir.</p>
+      <p class="rv">Trabajo cada lectura de forma personal, con dedicación y respeto, y te la explico con palabras simples para que puedas entenderla y usarla en tu día a día: en tus decisiones, tus vínculos y tu propósito.</p>
+      <ul class="vals rv"><li><i class="spark"></i>Dedicación</li><li><i class="spark"></i>Precisión</li><li><i class="spark"></i>Calidez</li></ul>
+      <a class="btn js-wa rv" href="#reservar"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>Reservar mi lectura con Sandra</a>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="que-es">
+  <svg class="wave" style="top:-1px;transform:scaleY(-1)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C240 80 480 0 720 30s480 50 720 10v40H0Z" fill="#fef5ee"/></svg>
+  <div class="wrap center">
+    <div class="emblem-mini rv" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="50" cy="50" r="44" stroke-dasharray="2 4"/><path d="M50 14 84 76H16Z"/><circle cx="50" cy="56" r="16"/><circle cx="50" cy="56" r="5" fill="currentColor"/></svg></div>
+    <span class="kick rv">¿Por qué la Numerología Pitagórica?</span>
+    <h2 class="rv">Una sabiduría milenaria para entender tu presente.</h2>
+    <div class="divider" aria-hidden="true"><i></i><span class="spark" style="width:14px;height:14px"></span><i></i></div>
+    <div class="cards" style="text-align:left">
+      <article class="card rv"><div class="n">01.</div><h3>Precisión</h3><hr><p>Cálculos rigurosos basados en los valores numéricos exactos de cada letra de tu nombre.</p><small>Tu nombre completo</small></article>
+      <article class="card rv"><div class="n">02.</div><h3>Claridad</h3><hr><p>Una interpretación directa y comprensible de tu personalidad y de tu destino.</p><small>Tu propósito de vida</small></article>
+      <article class="card rv"><div class="n">03.</div><h3>Tradición</h3><hr><p>Un método validado por siglos, respaldado por la sabiduría histórica de Pitágoras.</p><small>Sabiduría ancestral</small></article>
+    </div>
+    <div class="stats">
+      <div class="rv"><b data-n="9">9</b><span>Números principales</span></div>
+      <div class="rv"><b>20<em>+</em></b><span>Años de experiencia</span></div>
+      <div class="rv"><b>100<em>%</em></b><span>Lectura hecha para vos</span></div>
+    </div>
+  </div>
+  <svg class="wave" style="bottom:-1px" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C300 0 560 80 840 40s420-30 600 10v30H0Z" fill="#fef5ee"/></svg>
+</section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,64px);align-items:center}
+@media(max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
+.calc h2,.sec h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:16px}
+.calc h2 em,.sec h2 em{font-style:normal;color:var(--sun)}
+.lead{color:var(--soft);font-size:18px;max-width:56ch;margin:0 0 28px}
+.panel{position:relative;padding:clamp(24px,3.6vw,40px);border-radius:28px;background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px -36px #c2410c66;overflow:hidden}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:999px;background:var(--peach);margin-bottom:22px}
+.tabs button{min-height:46px;border:0;border-radius:999px;background:transparent;color:var(--soft);font:700 15px Manrope,sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.tabs button[aria-pressed=true]{background:var(--sun);color:#fff}
+.field{display:grid;gap:8px;margin-bottom:16px}
+.field span{font-weight:700;font-size:14px}
+.field input{width:100%;min-height:54px;padding:12px 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--cream);color:var(--ink);font:16px Manrope,sans-serif}
+.field input:focus{border-color:var(--sun);outline:none;box-shadow:0 0 0 4px #f2652222}
+.panel .btn{width:100%;justify-content:center}
+.hintx{font-size:13px;color:var(--soft);margin:10px 0 0;text-align:center}
+.out{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin-top:24px;padding-top:24px;border-top:1px dashed var(--line)}
+.out[hidden]{display:none}
+.num{position:relative;width:118px;height:118px;display:grid;place-items:center;font:400 54px Prata,serif;color:#fff;isolation:isolate}
+.num::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffb27a,#f26522 60%,#c2410c);box-shadow:0 0 50px #f2652266}
+.num::after{content:"";position:absolute;inset:-10px;z-index:-2;border-radius:50%;border:1px dashed #f26522;animation:spin 16s linear infinite}
+.out h3{font-size:26px;margin-bottom:6px}
+.out p{margin:0;color:var(--soft)}
+.steps-sum{font-size:13px;color:var(--soft);margin-top:8px!important;font-variant-numeric:tabular-nums}
+.out .btn{grid-column:1/-1}
+@media(max-width:520px){.out{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.num{width:96px;height:96px;font-size:44px}.out .btn{width:100%}}
+.pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.4) both}
+@keyframes pop{from{transform:scale(.3) rotate(-40deg);opacity:0}to{transform:none;opacity:1}}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:330px}
+.grid9 div{aspect-ratio:1;display:grid;place-items:center;border-radius:16px;background:#fff;border:1px solid var(--line);font:400 30px Prata,serif;color:var(--sun);transition:transform .3s,background .3s,color .3s}
+.grid9 div small{display:block;font:700 10px Manrope,sans-serif;letter-spacing:.12em;color:var(--soft);margin-top:-14px}
+.grid9 div.on{background:var(--sun);color:#fff;transform:scale(1.06)}
+.grid9 div.on small{color:#ffe3cc}
+.note{font-size:13px;color:var(--soft);margin-top:16px}
+</style>
+<section class="band" id="calcula">
+  <div class="wrap calc">
+    <div>
+      <span class="kick rv">Probalo ahora</span>
+      <h2 class="rv">Calculá tu <em>número</em> en segundos.</h2>
+      <p class="lead rv">Con tu fecha de nacimiento obtenés tu número de camino de vida. Con tu nombre completo, tu número de expresión. Es solo una muestra: en la lectura personalizada se interpretan todos tus números juntos.</p>
+      <div class="grid9 rv" id="grid9" aria-hidden="true"></div>
+    </div>
+    <div class="panel rv" aria-live="polite">
+      <div class="tabs" role="group" aria-label="Qué querés calcular">
+        <button type="button" id="t-fecha" aria-pressed="true">Camino de vida</button>
+        <button type="button" id="t-nombre" aria-pressed="false">Expresión</button>
+      </div>
+      <form id="f-fecha">
+        <label class="field"><span>Tu fecha de nacimiento</span><input type="date" id="fecha" required min="1900-01-01"></label>
+        <button class="btn" type="submit"><i class="spark" style="width:16px;height:16px"></i>Descubrir mi número</button>
+      </form>
+      <form id="f-nombre" hidden>
+        <label class="field"><span>Tu nombre completo (como figura en tu partida de nacimiento)</span><input type="text" id="nombre" autocomplete="name" placeholder="Ej. María Laura Gómez" required></label>
+        <button class="btn" type="submit"><i class="spark" style="width:16px;height:16px"></i>Descubrir mi número</button>
+      </form>
+      <p class="hintx">Tus datos no se guardan ni se envían a ningún lado.</p>
+      <div class="out" id="out" hidden>
+        <div class="num" id="num">7</div>
+        <div><h3 id="o-t"></h3><p id="o-d"></p><p class="steps-sum" id="o-s"></p></div>
+        <a class="btn js-wa-res" id="o-wa" href="#reservar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>Quiero mi lectura completa</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{background:var(--peach)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;margin-top:44px;counter-reset:s}
+.st{position:relative;padding:32px 28px;border-radius:24px;background:var(--cream);border:1px solid var(--line);transition:transform .35s,box-shadow .35s}
+.st:hover{transform:translateY(-6px);box-shadow:0 24px 44px -28px #c2410c88}
+.st .ic{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#fff;font:400 24px Prata,serif;margin-bottom:20px;box-shadow:0 0 0 8px #f2652222}
+.st h3{font-size:24px;margin-bottom:10px}
+.st p{margin:0;color:var(--soft)}
+</style>
+<section class="band sec" id="lectura">
+  <svg class="wave" style="top:-1px;transform:scaleY(-1)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C240 80 480 0 720 30s480 50 720 10v40H0Z" fill="#fef5ee"/></svg>
+  <div class="wrap center">
+    <span class="kick rv">Tu lectura personalizada</span>
+    <h2 class="rv">Cada cálculo se hace <em>especialmente para vos.</em></h2>
+    <div class="flow" style="text-align:left">
+      <div class="st rv"><div class="ic">1</div><h3>Reservás tu turno</h3><p>Escribime por WhatsApp y coordinamos el día de tu lectura.</p></div>
+      <div class="st rv"><div class="ic">2</div><h3>Me pasás tus datos</h3><p>Tu nombre completo y tu fecha de nacimiento: con eso se calculan todos tus números.</p></div>
+      <div class="st rv"><div class="ic">3</div><h3>Recibís tu lectura</h3><p>Tu camino de vida, tu expresión, tu alma y tu personalidad, interpretados juntos y explicados con claridad.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.testi{background:var(--deep);color:#fde6d6}
+.testi h2{color:#fff1e6;font-size:clamp(34px,4.4vw,52px)}
+.testi h2 em{font-style:normal;color:var(--sun2)}
+.car{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 24px;margin-top:40px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.q{flex:0 0 min(400px,86%);scroll-snap-align:start;padding:34px 30px;border-radius:24px;background:#ffffff0a;border:1px solid #ff8a3d44;display:flex;flex-direction:column;gap:22px;text-align:left}
+.q .mark{font:400 70px/0.6 Prata,serif;color:var(--sun2);height:30px}
+.q p{margin:0;font:400 21px/1.5 Prata,serif;color:#fff1e6}
+.q footer{margin-top:auto;display:flex;align-items:center;gap:12px}
+.q .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#fff;font-weight:800}
+.q b{display:block;color:#fff1e6}
+.q small{color:#f4cdb6;letter-spacing:.06em}
+.stars{color:var(--sun2);letter-spacing:3px;font-size:14px}
+.car-nav{display:flex;justify-content:center;gap:12px}
+.car-nav button{width:52px;height:52px;border-radius:50%;border:1px solid #ff8a3d66;background:transparent;color:#fde6d6;font-size:20px;cursor:pointer;transition:background .25s}
+.car-nav button:hover{background:var(--sun);border-color:var(--sun)}
+</style>
+<section class="band testi" id="testimonios">
+  <svg class="wave" style="top:-1px;transform:scaleY(-1)" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C300 0 560 80 840 40s420-30 600 10v30H0Z" fill="#fde6d6"/></svg>
+  <div class="wrap center">
+    <span class="kick rv">Clientes satisfechos</span>
+    <h2 class="rv">Lo que dicen quienes ya <em>conocieron sus números.</em></h2>
+    <div class="car" id="car"></div>
+    <div class="car-nav"><button type="button" id="prev" aria-label="Anterior">←</button><button type="button" id="next" aria-label="Siguiente">→</button></div>
+  </div>
+</section>
+
+<style>
+.faq{max-width:820px;margin:40px auto 0;display:grid;gap:12px}
+.faq details{border-radius:20px;background:#fff;border:1px solid var(--line);transition:box-shadow .3s}
+.faq details[open]{box-shadow:0 20px 40px -30px #c2410c88}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;cursor:pointer;font:400 21px Prata,serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--peach);color:var(--sun);font-style:normal;font-size:20px;transition:transform .3s,background .3s,color .3s}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--sun);color:#fff}
+.faq details p{margin:0;padding:0 26px 22px;color:var(--soft);animation:up .35s ease-out}
+</style>
+<section class="band" id="preguntas">
+  <div class="wrap center">
+    <span class="kick rv">Preguntas frecuentes</span>
+    <h2 class="rv" style="font-size:clamp(34px,4.4vw,52px)">Todo sobre la <em style="font-style:normal;color:var(--sun)">Numerología Pitagórica</em></h2>
+    <div class="faq" id="faq" style="text-align:left"></div>
+  </div>
+</section>
+
+<style>
+.final{background:radial-gradient(70% 90% at 50% 0,#ffb27a33,transparent 70%),var(--deep);color:#fde6d6;text-align:center;overflow:hidden}
+.cosmos{position:relative;width:min(340px,78vw);aspect-ratio:1;margin:0 auto 34px}
+.cosmos .ring{position:absolute;border-radius:50%;border:1px dashed #ff8a3d55}
+.cosmos .r1{inset:0;animation:spin 60s linear infinite}
+.cosmos .r2{inset:18%;border-style:dotted;border-color:#ff8a3d77;animation:spin 40s linear infinite reverse}
+.cosmos .r3{inset:34%;border:1px solid #ff8a3d33}
+.cosmos .slot{position:absolute;left:50%;top:50%;width:0;height:0}
+.cosmos .n{position:absolute;left:0;top:0;width:var(--s,46px);height:var(--s,46px);margin:calc(var(--s,46px)/-2);border-radius:50%;display:grid;place-items:center;font:400 calc(var(--s,46px)*.46) Prata,serif;color:#fff1e6;background:radial-gradient(circle at 35% 30%,#ff9a52,#f26522 55%,#a8380b);box-shadow:0 0 18px #f2652288,inset 0 0 0 1px #ffd2b0aa;animation:spin 60s linear infinite reverse,bob 4s ease-in-out infinite}
+.cosmos .r2 .n{--s:36px;background:radial-gradient(circle at 35% 30%,#ffd9bd,#ff8a3d 60%,#c2410c);color:#3b1408;animation:spin 40s linear infinite,bob 3.4s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -6px}}
+.core{position:absolute;inset:39%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff6ec 0,#ffb27a 35%,#f26522 70%,#c2410c);box-shadow:0 0 40px #f26522,0 0 90px #ff8a3d88;animation:pulse 3.6s ease-in-out infinite}
+.core b{font:400 clamp(30px,7vw,40px) Prata,serif;color:#3b1408;transition:opacity .4s,transform .4s}
+.core b.out{opacity:0;transform:scale(.6)}
+.flare{position:absolute;color:#ffd2b0;animation:tw 2.6s ease-in-out infinite;filter:drop-shadow(0 0 6px #ff8a3d)}
+.cosmos .beam{position:absolute;left:50%;top:50%;width:150%;height:1px;translate:-50% -50%;background:linear-gradient(90deg,transparent,#ff8a3d66,transparent);animation:spin 18s linear infinite}
+.cosmos .beam.b2{animation-duration:26s;animation-direction:reverse;opacity:.6}
+.final h2{font-size:clamp(36px,5vw,62px);color:#fff1e6;max-width:18ch;margin:0 auto 16px}
+.final h2 em{font-style:normal;color:var(--sun2)}
+.final p{color:#f4cdb6;max-width:50ch;margin:0 auto 30px;font-size:18px}
+.final .num-wa{display:block;margin-top:18px;font-weight:700;letter-spacing:.06em;color:#f4cdb6}
+footer.foot{background:var(--night);color:#c99a82;font-size:14px;padding:26px max(5vw,16px)}
+footer.foot .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+@media(max-width:600px){footer.foot{padding-bottom:96px}}
+.fab{position:fixed;z-index:40;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#1fa855;color:#fff;box-shadow:0 14px 30px -10px #1fa855;opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .3s,transform .3s}
+.fab.on{opacity:1;transform:none;pointer-events:auto}
+.fab svg{width:30px;height:30px;fill:#fff}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1fa855;animation:ring 2.4s infinite}
+@keyframes ring{to{transform:scale(1.6);opacity:0}}
+</style>
+<section class="band final" id="reservar">
+  <div class="cosmos rv" id="cosmos" aria-hidden="true">
+    <span class="beam"></span><span class="beam b2"></span>
+    <div class="ring r1" id="r1"></div>
+    <div class="ring r2" id="r2"></div>
+    <div class="ring r3"></div>
+    <div class="core"><b id="core">5</b></div>
+  </div>
+  <h2 class="rv">Tus números ya tienen algo <em>para decirte.</em></h2>
+  <p class="rv">Reservá tu lectura personalizada de Numerología Pitagórica y empezá a entender tu camino.</p>
+  <a class="btn js-wa rv" href="#reservar"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>Reservar turno por WhatsApp</a>
+  <span class="num-wa" id="num-wa"></span>
+</section>
+<footer class="foot"><div class="wrap"><span>© <span id="yr"></span> Numerología Pitagórica · Mar del Plata</span><span>Desarrollado por <strong style="color:#f4cdb6">Brisa Ortiz Dev</strong></span></div></footer>
+<a class="fab js-wa" id="fab" href="#reservar" aria-label="Reservar turno por WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+
+<script>
+{
+  // ===== Configuración =====
+  // WhatsApp en formato internacional: 54 9 + característica sin 0 + número sin 15.
+  const WHATSAPP = '5492233049372';
+  const WHATSAPP_VISIBLE = '+54 9 223 304-9372';
+
+  const TESTI = [
+    ['Brisa Ortiz','La numerología me ayudó a entender mi propósito de vida. ¡Increíble experiencia!'],
+    ['Francisco Hinojal','Gracias a la guía numérica, mejoré mis relaciones personales significativamente.'],
+    ['Rocio Ortiz','El reporte personalizado fue preciso y revelador. Un cambio total para mí.'],
+    ['Fiama Viera','Todas sus predicciones se cumplieron para mí, te abre la mente a nuevos pensamientos, te cambia la forma de ver las cosas para bien.'],
+    ['Maria Silvia Gelsi','La recomiendo por la precisión, calidad y el conocimiento con los datos que aporta.']
+  ];
+  const FAQ = [
+    ['¿Qué es la numerología?','Es el estudio de la vibración numérica y su influencia en la vida humana, según la tradición pitagórica.'],
+    ['¿Cómo se calcula tu número?','Se asigna un valor a cada letra de tu nombre completo y se suma hasta obtener un dígito. Con tu fecha de nacimiento se calcula tu camino de vida.'],
+    ['¿Por qué usar mi nombre completo?','Porque refleja la energía vital y el propósito de vida, no solo la identidad social actual.'],
+    ['¿Cuántos tipos de números hay?','Existen 9 números principales y distintos tipos de números: ruta de vida, expresión, alma y personalidad, entre otros.'],
+    ['¿Es un servicio personalizado?','Sí. Cada cálculo se realiza específicamente para vos, considerando tu nombre completo y tu fecha de nacimiento.']
+  ];
+  const MEAN = {
+    1:['El líder','Independencia, iniciativa y fuerza para abrir caminos propios.'],
+    2:['El mediador','Sensibilidad, cooperación y el don de unir a las personas.'],
+    3:['El creativo','Expresión, alegría y comunicación que contagia.'],
+    4:['El constructor','Orden, esfuerzo y bases sólidas para todo lo que hacés.'],
+    5:['El aventurero','Libertad, cambio y curiosidad por vivir experiencias nuevas.'],
+    6:['El protector','Amor, responsabilidad y cuidado de los tuyos.'],
+    7:['El buscador','Introspección, sabiduría y búsqueda de la verdad.'],
+    8:['El realizador','Poder personal, ambición y capacidad de concretar.'],
+    9:['El humanista','Compasión, generosidad y una mirada amplia del mundo.'],
+    11:['Número maestro 11','Intuición elevada e inspiración para guiar a otros.'],
+    22:['Número maestro 22','El gran constructor: visión para llevar sueños a la realidad.'],
+    33:['Número maestro 33','El maestro del amor: servicio, enseñanza y entrega.']
+  };
+  // Tabla pitagórica: A J S = 1, B K T = 2, ... I R = 9
+  const VAL = {}; 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach((c,i)=>VAL[c]=i%9+1); VAL['Ñ']=VAL['N'];
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const wa = t => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll('.js-wa').forEach(a => { a.href = wa('¡Hola! Quisiera reservar un turno para una lectura de Numerología Pitagórica.'); a.target = '_blank'; a.rel = 'noopener'; });
+  $('num-wa').textContent = WHATSAPP_VISIBLE;
+  $('yr').textContent = new Date().getFullYear();
+
+  $('grid9').innerHTML = [1,2,3,4,5,6,7,8,9].map(n => `<div data-g="${n}">${n}<small>${MEAN[n][0].replace('El ','').toUpperCase()}</small></div>`).join('');
+  $('car').innerHTML = TESTI.map(([n,t]) => `<figure class="q" style="margin:0"><div class="mark">“</div><p>${esc(t)}</p><footer><span class="av">${esc(n[0])}</span><span><b>${esc(n)}</b><span class="stars" aria-label="5 estrellas">★★★★★</span></span></footer></figure>`).join('');
+  $('faq').innerHTML = FAQ.map(([q,a],i) => `<details class="rv" ${i===0?'open':''}><summary>${q}<i aria-hidden="true">+</i></summary><p>${a}</p></details>`).join('');
+
+  // Carrusel
+  const car = $('car');
+  const step = d => { const q = car.querySelector('.q'); car.scrollBy({left:d*(q.offsetWidth+20), behavior: still?'auto':'smooth'}); };
+  $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+  car.tabIndex = 0; car.addEventListener('keydown', e => { if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); });
+  let auto = still ? null : setInterval(() => { if (car.scrollLeft + car.clientWidth >= car.scrollWidth - 5) car.scrollTo({left:0,behavior:'smooth'}); else step(1); }, 5000);
+  ['pointerdown','focusin','mouseenter'].forEach(ev => car.addEventListener(ev, () => { clearInterval(auto); auto = null; }));
+
+  // Calculadora
+  const reduce = n => { const s=[n]; while (n > 9 && ![11,22,33].includes(n)) { n = String(n).split('').reduce((a,b)=>a+ +b,0); s.push(n); } return {n, s}; };
+  let mode = 'fecha';
+  const setMode = m => { mode = m; $('t-fecha').setAttribute('aria-pressed', m==='fecha'); $('t-nombre').setAttribute('aria-pressed', m==='nombre'); $('f-fecha').hidden = m!=='fecha'; $('f-nombre').hidden = m!=='nombre'; $('out').hidden = true; mark(0); };
+  $('t-fecha').onclick = () => setMode('fecha'); $('t-nombre').onclick = () => setMode('nombre');
+  const mark = n => document.querySelectorAll('#grid9 div').forEach(d => d.classList.toggle('on', +d.dataset.g === n));
+  const show = (n, chain, label, msg) => {
+    const [t,d] = MEAN[n];
+    $('o-t').textContent = `${label} ${n} · ${t}`; $('o-d').textContent = d; $('o-s').textContent = chain;
+    const num = $('num'); $('out').hidden = false; num.classList.remove('pop'); void num.offsetWidth; num.classList.add('pop');
+    if (still) num.textContent = n; else { let i = 0; const roll = setInterval(() => { num.textContent = (i++ % 9) + 1; if (i > 12) { clearInterval(roll); num.textContent = n; } }, 55); }
+    mark(n > 9 ? [2,4,6][[11,22,33].indexOf(n)] : n);
+    $('o-wa').href = wa(msg);
+  };
+  $('f-fecha').addEventListener('submit', e => {
+    e.preventDefault(); const v = $('fecha').value; if (!v) return;
+    const digits = v.replace(/-/g,''); const sum = digits.split('').reduce((a,b)=>a+ +b,0); const r = reduce(sum);
+    const [y,m,d] = v.split('-');
+    show(r.n, `${d}/${m}/${y} → ${r.s.join(' → ')}`, 'Camino de vida', `¡Hola! Calculé mi número de camino de vida en tu página y me dio ${r.n}. Quisiera reservar una lectura completa de Numerología Pitagórica.`);
+  });
+  $('f-nombre').addEventListener('submit', e => {
+    e.preventDefault(); const raw = $('nombre').value.trim(); if (!raw) return;
+    const clean = raw.toUpperCase().replace(/Ñ/g,'Ñ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/N\u0303/g,'Ñ');
+    const letters = clean.split('').filter(c => VAL[c]); if (!letters.length) return;
+    const sum = letters.reduce((a,c)=>a+VAL[c],0); const r = reduce(sum);
+    show(r.n, `${letters.length} letras → ${r.s.join(' → ')}`, 'Expresión', `¡Hola! Calculé mi número de expresión en tu página y me dio ${r.n}. Quisiera reservar una lectura completa de Numerología Pitagórica.`);
+  });
+
+  // Números flotantes en círculos
+  const ring = (id, nums, r) => $(id).innerHTML = nums.map((n,i) => { const a = i/nums.length*360; return `<span class="slot" style="transform:rotate(${a}deg) translate(${r}) rotate(${-a}deg)"><i class="n" style="animation-delay:0s,${(i*.37).toFixed(2)}s;font-style:normal">${n}</i></span>`; }).join('');
+  ring('r1', [1,2,3,4,5,6,7,8,9], 'calc(min(340px,78vw)/2)');
+  ring('r2', [11,22,33], 'calc(min(340px,78vw)*.32)');
+  const cos = $('cosmos');
+  [[4,10,20],[86,6,16],[94,62,22],[10,84,14],[50,-4,12],[70,92,18],[-2,46,16]].forEach(([x,y,s],i) => { const f=document.createElement('i'); f.className='spark flare'; f.style.cssText=`left:${x}%;top:${y}%;width:${s}px;height:${s}px;animation-delay:${(i*.45).toFixed(2)}s`; cos.appendChild(f); });
+  if (!still){ let k=4; const core=$('core'); setInterval(()=>{ core.classList.add('out'); setTimeout(()=>{ k=k%9+1; core.textContent=k; core.classList.remove('out'); },400); },2200); }
+
+  // Nav y botón flotante
+  const nav = $('nav'), fab = $('fab');
+  const onScroll = () => { nav.classList.toggle('sc', scrollY > 10); fab.classList.toggle('on', scrollY > innerHeight * .8); };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  addEventListener('claude:export', e => e.detail.setRows('#car', TESTI.map(([n,t]) => ({Nombre:n, Comentario:t}))));
+}
+</script>
+</body>
+</html>
