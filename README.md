@@ -14,7 +14,9 @@ Landing page de Sandra, numeróloga pitagórica con más de 20 años de experien
 ## Archivos
 - `index.html`: toda la página (HTML, CSS y JavaScript).
 - `emblema.webp`: emblema del logo.
-- `icono.webp`: ícono de la pestaña y del menú.
+- `icono.webp`: logo chico del menú.
+- `favicon.svg`, `favicon.ico`, `favicon-32.png`: ícono de la pestaña del navegador.
+- `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest`: ícono al guardar la página en el celular.
 
 ## Configuración
 Al principio del `<script>` en `index.html`:
